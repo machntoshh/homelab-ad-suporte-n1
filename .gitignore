@@ -1,0 +1,6 @@
+*.vhdx
+*.vhd
+*.iso
+*.log
+.DS_Store
+Thumbs.db
